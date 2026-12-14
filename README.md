@@ -1,6 +1,6 @@
 # Internet Archetype
 
-Five questions. One deeply unserious internet archetype. Find your online vibe and send the result to the group chat.
+Five-question personality quiz for your very specific corner of the internet. Find your archetype and share it with the group chat.
 
 ## Run it locally
 
